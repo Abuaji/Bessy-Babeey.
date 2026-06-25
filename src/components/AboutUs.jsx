@@ -3,25 +3,6 @@ import React from 'react';
 const AboutUs = () => {
   return (
     <section className="about-us" id="about">
-      {/* Decorative floating Globe (top-left) */}
-      <div className="about-us__globe">
-        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          {/* Shadow behind globe */}
-          <circle cx="62" cy="62" r="50" fill="#000000" fillOpacity="0.06" />
-          {/* Blue ocean */}
-          <circle cx="60" cy="60" r="50" fill="#4ea5eb" />
-          {/* Green landmasses (Continents) */}
-          <path d="M60 10C83.5 10 100.5 25 102 45C103.5 65 91 80 82 85C73 90 68 107 55 109C42 111 25 101.5 18 90C11 78.5 10 59 10 50C10 27.9 32.4 10 60 10Z" fill="#69db7c" />
-          {/* Extra continent shapes for cartoon details */}
-          <path d="M22 35C24.5 32 30 33 33 39C36 45 32 50 28 48C24 46 19.5 38 22 35Z" fill="#51cf66" />
-          {/* North/South America vibe */}
-          <path d="M38 72C42 70 47 72 49 76C51 80 43.5 88.5 37 87C30.5 85.5 34 74 38 72Z" fill="#51cf66" />
-          <path d="M78 28C84 25 87 32 85 36C83 40 76 38 74 34C72 30 72 31 78 28Z" fill="#51cf66" />
-          {/* Cartoon white atmosphere highlight */}
-          <path d="M20 25C30 15 45 12 60 12C61.1 12 61.1 10 60 10C44 10 28 13 17 23C15.8 24.1 18.8 26.2 20 25Z" fill="white" fillOpacity="0.4" />
-        </svg>
-      </div>
-
       {/* Decorative rotating Galaxy (bottom-right) */}
       <div className="about-us__galaxy">
         <svg width="180" height="150" viewBox="0 0 180 150" fill="none" xmlns="http://www.w3.org/2000/svg">
