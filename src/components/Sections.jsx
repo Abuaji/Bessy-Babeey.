@@ -1,11 +1,6 @@
 
 const ShopNowDivider = () => (
   <section className="shop-divider">
-    <span className="shop-divider__deco">💛</span>
-    <span className="shop-divider__deco">💙</span>
-    <span className="shop-divider__deco">💗</span>
-    <span className="shop-divider__deco">⭐</span>
-    <span className="shop-divider__deco">🌟</span>
     <div className="shop-divider__inner">
       <p className="shop-divider__text">Premium quality products for your precious ones</p>
       <a href="#shop" className="shop-divider__btn" id="main-shop-now-btn">
@@ -93,19 +88,7 @@ const products = [
 
 const ProductsSection = () => (
   <section className="products" id="featured">
-    {/* Floating Decorative SVGs in Background */}
-    <div className="products__bg-shape products__bg-shape--left">
-      <svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="150" cy="250" r="150" fill="var(--teal-light)" fillOpacity="0.4" />
-        <circle cx="250" cy="150" r="100" fill="var(--pink-light)" fillOpacity="0.3" />
-      </svg>
-    </div>
-    <div className="products__bg-shape products__bg-shape--right">
-      <svg width="300" height="400" viewBox="0 0 300 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M50 100 C150 50, 250 150, 200 250 C150 350, 50 250, 50 100 Z" fill="var(--yellow-light)" fillOpacity="0.5" />
-        <circle cx="220" cy="300" r="60" fill="var(--teal-light)" fillOpacity="0.3" />
-      </svg>
-    </div>
+
 
     <div className="container" style={{ position: 'relative', zIndex: '2' }}>
       <div className="products__header">
@@ -250,13 +233,6 @@ const topProducts = [
 
 const TopProducts = () => (
   <section className="curated-picks" id="top-products">
-    {/* Decorative floating elements for children's website theme */}
-    <span className="deco-shape deco-shape--1" style={{ top: '12%', left: '4%', color: '#ffde03', fontSize: '1.8rem', animationDelay: '0s' }}>⭐</span>
-    <span className="deco-shape deco-shape--2" style={{ top: '55%', left: '3%', color: '#F4607A', fontSize: '2.2rem', animationDelay: '1.5s' }}>🎈</span>
-    <span className="deco-shape deco-shape--3" style={{ top: '18%', right: '4%', color: '#17C3CE', fontSize: '1.6rem', animationDelay: '0.8s' }}>✨</span>
-    <span className="deco-shape deco-shape--4" style={{ top: '70%', right: '5%', color: '#f5b800', fontSize: '2rem', animationDelay: '2.3s' }}>🌟</span>
-    <span className="deco-shape deco-shape--5" style={{ top: '35%', left: '48%', color: '#6C63FF', fontSize: '1.5rem', animationDelay: '3.1s' }}>🍭</span>
-
     <div className="container">
       <h2 className="curated-picks__title">Curated Just for you</h2>
 
@@ -333,12 +309,6 @@ export { ShopNowDivider, ProductsSection, TopProducts, CategoryGrid };
 /* ── Category Grid (Study Table, High Chair, Battery Jeep, etc.) ── */
 const CategoryGrid = () => (
   <section className="cat-grid" id="categories">
-    {/* Background deco */}
-    <span className="deco-shape deco-shape--1" style={{ top: '8%', left: '2%', color: '#ffde03', fontSize: '2rem' }}>⭐</span>
-    <span className="deco-shape deco-shape--2" style={{ top: '70%', left: '1%', color: '#F4607A', fontSize: '2.4rem', animationDelay: '1.2s' }}>🎈</span>
-    <span className="deco-shape deco-shape--3" style={{ top: '15%', right: '2%', color: '#17C3CE', fontSize: '1.8rem', animationDelay: '0.6s' }}>✨</span>
-    <span className="deco-shape deco-shape--4" style={{ top: '75%', right: '3%', color: '#f5b800', fontSize: '2.2rem', animationDelay: '2s' }}>🌟</span>
-
     <div className="container">
       <div className="cat-grid__cards">
         {topProducts.map((p) => (
